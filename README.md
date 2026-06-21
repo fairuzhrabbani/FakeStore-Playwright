@@ -19,7 +19,6 @@ APIs used:
 - **Ajv (JSON Schema Validation)**
 - **HTML Report (Playwright Built-in)**
 
----
 
 ---
 
